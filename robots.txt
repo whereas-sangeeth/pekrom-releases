@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://whereas-sangeeth.github.io/pekrom-releases/sitemap.xml
