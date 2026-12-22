@@ -1,0 +1,1 @@
+import{a as e,i as t,n,r,s as i,t as a}from"./goodbye-BP5hDzmq.js";function o(...o){let s=t(),c=a();document.querySelector(`#top`).append(...o,c),e(),r(s,()=>[...o,c]);let l=new IntersectionObserver(([e])=>{e.isIntersecting&&(l.disconnect(),i(c.querySelector(`.him`),1,{face:()=>n.on?`flirty`:`default`}))},{rootMargin:`700px`});l.observe(c)}export{o as t};
