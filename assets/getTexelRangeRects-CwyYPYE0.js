@@ -1,4 +1,4 @@
-import{S as e,mt as t,wt as n}from"./guide-Bx7q1rd3.js";var r={name:`local-uniform-bit`,vertex:{header:`
+import{S as e,mt as t,wt as n}from"./guide-C8LtJVIr.js";var r={name:`local-uniform-bit`,vertex:{header:`
 
             struct LocalUniforms {
                 uTransformMatrix:mat3x3<f32>,

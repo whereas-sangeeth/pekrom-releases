@@ -1,1 +1,0 @@
-import{i as e,n as t,o as n,r,t as i}from"./goodbye-DDP6_fih.js";function a(...a){let o=r(),s=null,c=i(()=>s);document.querySelector(`#top`).append(...a,c),e(),t(o,()=>[...a,c]);let l=new IntersectionObserver(([e])=>{e.isIntersecting&&(l.disconnect(),n(c.querySelector(`.him`),1).then(e=>{s=e}))},{rootMargin:`700px`});l.observe(c)}export{a as t};
